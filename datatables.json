@@ -1,0 +1,18 @@
+{
+    "js": [
+        "js/rowReorder.bootstrap6.js",
+        "js/rowReorder.bootstrap6.min.js",
+        "js/rowReorder.bootstrap6.min.mjs",
+        "js/rowReorder.bootstrap6.mjs"
+    ],
+    "css": [
+        "css/rowReorder.bootstrap6.css",
+        "css/rowReorder.bootstrap6.min.css"
+    ],
+    "types": [
+        "types/rowReorder.bootstrap6.d.ts"
+    ],
+    "src-repo": "http://github.com/DataTables/RowReorder",
+    "last-tag": "2.1.1",
+    "last-sync": "4ff0d5bb7ace253e1f75e28c4a6a41fa39f90353"
+}

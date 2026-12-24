@@ -1,11 +1,11 @@
-/*! RowReorder Bootstrap 5 styling 2.1.1 for DataTables
+/*! RowReorder Bootstrap 6 styling 2.1.1 for DataTables
  * Copyright (c) SpryMedia Ltd - datatables.net/license
  */
 
 (function(factory){
 	if (typeof define === 'function' && define.amd) {
 		// AMD
-		define(['datatables.net-bs6', 'datatables.net-rowreorder'], function (dt) {
+		define(['datatables.net-bs', 'datatables.net-rowreorder'], function (dt) {
 			return factory(window, document, dt);
 		});
 	}
@@ -20,7 +20,7 @@
 				
 				var DataTable = root.DataTable ?
 					root.DataTable :
-					require('datatables.net-bs6')(root);
+					require('datatables.net-bs')(root);
 
 				if (! root.DataTable.RowReorder) {
 					require('datatables.net-rowreorder')(root);
@@ -32,7 +32,7 @@
 		else {
 			var DataTable = window.DataTable ?
 				window.DataTable :
-				require('datatables.net-bs6');
+				require('datatables.net-bs');
 
 			if (! window.DataTable.RowReorder) {
 				require('datatables.net-rowreorder');
